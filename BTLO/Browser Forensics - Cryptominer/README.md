@@ -42,6 +42,8 @@ File `.ad1` dibuka di FTK Imager lewat **File → Add Evidence Item → Image Fi
 
 Di dalam folder `User Data`, ada 2 folder profile: `Default` dan `Profile 1`.
 
+![Browser profile folders](./assets/user.png)
+
 **Jawaban:** `2`
 
 ---
@@ -49,6 +51,8 @@ Di dalam folder `User Data`, ada 2 folder profile: `Default` dan `Profile 1`.
 ### 2. What is the name of the browser theme installed on Google Chrome?
 
 Theme di Chrome juga tersimpan sebagai extension di folder `Extensions/` profile `Default`. Dibanding buka satu-satu lewat `Preferences`, langsung cari ke folder `_locales/en/messages.json` extension yang berfungsi sebagai theme — dipilih locale `en` karena isinya cuma translasi per bahasa, bukan konten yang beda. Field `appName.message` di situ nunjukin nama theme-nya.
+
+![messages.json theme name](./assets/name%20of%20theme.png)
 
 **Jawaban:** `Earth in Space`
 
@@ -58,13 +62,15 @@ Theme di Chrome juga tersimpan sebagai extension di folder `Extensions/` profile
 
 Masih di folder `Extensions/` profile `Default`, buka `manifest.json` tiap folder extension satu per satu sampai ketemu yang mencurigakan. Folder dengan ID `egnfmleidkolminhjlkaomjefheafbbb` punya field `name` yang jelas-jelas nunjukin fungsi mining.
 
+![manifest.json cryptominer extension](./assets/manifest%20of%20crypto.png)
+
 **Jawaban:** Extension ID `egnfmleidkolminhjlkaomjefheafbbb`, Extension Name `DFP Cryptocurrency Miner`
 
 ---
 
 ### 4. What is the description text of this extension?
 
-Masih dari `manifest.json` extension yang sama, field `description`.
+Masih dari `manifest.json` extension yang sama, field `description` (lihat screenshot di soal #3).
 
 **Jawaban:** `Allows staff members to mine cryptocurrency in the background of their web browser`
 
@@ -74,13 +80,15 @@ Masih dari `manifest.json` extension yang sama, field `description`.
 
 `manifest.json` nunjukin `background.js` sebagai background script extension. Setelah di-export dan dibuka, isinya nge-load `<script src="https://crypto-loot.com/lib/miner.min.js">` dan inisialisasi object `CryptoLoot.Anonymous(...)`.
 
+![background.js miner script](./assets/bacground%20js.png)
+
 **Jawaban:** `crypto-loot`
 
 ---
 
 ### 6. How many hashes is the crypto miner calculating per second?
 
-Masih di `background.js`, ada `setInterval` tiap 1000ms (1 detik) yang manggil `miner.getHashesPerSecond(20)` buat update stats hashrate.
+Masih di `background.js`, ada `setInterval` tiap 1000ms (1 detik) yang manggil `miner.getHashesPerSecond(20)` buat update stats hashrate (lihat screenshot di soal #5).
 
 **Jawaban:** `20`
 
@@ -88,7 +96,7 @@ Masih di `background.js`, ada `setInterval` tiap 1000ms (1 detik) yang manggil `
 
 ### 7. What is the public key associated with this mining activity?
 
-Parameter pertama di constructor `CryptoLoot.Anonymous('b23efb4650150d5bc5b2de6f05267272cada06d985a0', {...})` adalah site/public key yang dipakai buat mining session.
+Parameter pertama di constructor `CryptoLoot.Anonymous('b23efb4650150d5bc5b2de6f05267272cada06d985a0', {...})` adalah site/public key yang dipakai buat mining session (lihat screenshot di soal #5).
 
 **Jawaban:** `b23efb4650150d5bc5b2de6f05267272cada06d985a0`
 
@@ -97,6 +105,12 @@ Parameter pertama di constructor `CryptoLoot.Anonymous('b23efb4650150d5bc5b2de6f
 ### 8. What is the URL of the official Twitter page of the javascript web miner?
 
 Verifikasi domain `crypto-loot.com` lewat urlscan.io, ketemu referensi social media resmi di footer situsnya, mengarah ke akun Twitter/X `@CryptoLootMiner`.
+
+![crypto-loot.com homepage](./assets/url%20crypto%20loot.png)
+
+![urlscan.io source crypto-loot.com](./assets/url-scan.png)
+
+![Crypto Loot official Twitter/X account](./assets/twitter%20account.png)
 
 **Jawaban:** `twitter.com/CryptoLootMiner`
 
