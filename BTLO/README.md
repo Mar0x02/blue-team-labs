@@ -10,6 +10,7 @@ Platform investigasi dan incident response. Setiap lab mensimulasikan insiden ny
 
 | Challenge | Category | Difficulty | Status | Date |
 |-----------|----------|------------|--------|------|
+| [Browser Forensics - Cryptominer](./Browser%20Forensics%20-%20Cryptominer/) | Digital Forensics / Browser Forensics | Easy | ✅ | 2026-12-19 |
 | [Piggy](./Piggy/) | PCAP Analysis | Medium | ✅ | 2026-05-29 |
 | [Bruteforce](./Bruteforce/) | Log Analysis | Easy | ✅ | 2026-05-29 |
 | [BEC-ky](./BEC-ky/) | Email Forensics / BEC | Easy | ✅ | 2026-05-29 |

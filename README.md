@@ -10,7 +10,9 @@ Dokumentasi perjalanan belajar Blue Team & SOC Analyst — berisi writeup challe
 
 | Challenge | Platform | Category | Difficulty | Status | Date |
 |-----------|----------|----------|------------|--------|------|
+| [Browser Forensics - Cryptominer](./BTLO/Browser%20Forensics%20-%20Cryptominer/) | BTLO | Digital Forensics / Browser Forensics | Easy | ✅ | 2026-12-19 |
 | [Source](./BTLO/Source/) | BTLO | Manual Code Review / Vulnerability Research | Medium | ✅ | 2026-08-21 |
+| [LGDroid Lab](./CyberDefenders/LGDroid%20Lab/) | CyberDefenders | Endpoint Forensics | Medium | 🔄 | - |
 | [Hidden Launch](./BTLO/Hidden%20Launch/) | BTLO | Digital Forensics / macOS Forensics | Medium | 🔄 | - |
 | [Network Analysis - Ransomware](./BTLO/Network%20Analysis%20-%20Ransomware/) | BTLO | Network Forensics / PCAP Analysis | Medium | ✅ | 2026-08-21 |
 | [BlackEnergy Lab](./CyberDefenders/BlackEnergy%20Lab/) | CyberDefenders | Endpoint Forensics | Medium | ✅ | 2026-08-15 |
@@ -82,6 +84,7 @@ Platform berbasis investigasi dan incident response. Setiap lab mensimulasikan i
 
 | Challenge | Category | Difficulty | Status |
 |-----------|----------|------------|--------|
+| [Browser Forensics - Cryptominer](./BTLO/Browser%20Forensics%20-%20Cryptominer/) | Digital Forensics / Browser Forensics | Easy | ✅ |
 | [Piggy](./BTLO/Piggy/) | PCAP Analysis | Medium | ✅ |
 | [Bruteforce](./BTLO/Bruteforce/) | Log Analysis | Easy | ✅ |
 | [BEC-ky](./BTLO/BEC-ky/) | Email Forensics / BEC | Easy | ✅ |
@@ -119,6 +122,7 @@ Platform blue team dengan skenario forensik dan threat hunting berbasis PCAP, me
 
 | Challenge | Category | Difficulty | Status |
 |-----------|----------|------------|--------|
+| [LGDroid Lab](./CyberDefenders/LGDroid%20Lab/) | Endpoint Forensics | Medium | 🔄 |
 | [BlackEnergy Lab](./CyberDefenders/BlackEnergy%20Lab/) | Endpoint Forensics | Medium | ✅ |
 | [OpenWire Lab](./CyberDefenders/OpenWire%20Lab/) | Network Forensics | Medium | ✅ |
 | [3CX Supply Chain Lab](./CyberDefenders/3CX%20Supply%20Chain%20Lab/) | Threat Intelligence | Easy | ✅ |
