@@ -40,3 +40,4 @@ Platform investigasi dan incident response. Setiap lab mensimulasikan insiden ny
 | [D3FEND](./D3FEND/) | Framework | Easy | ✅ | 2026-05-09 |
 | [Macro-ni](./Macro-ni/) | Malware Analysis | Medium | ✅ | - |
 | [Curiosity](./Curiosity/) | Threat Hunting | Medium | ✅ | - |
+| [Malicious PowerShell Analysis](./Malicious%20PowerShell%20Analysis/) | Endpoint Forensics | Medium | ✅ | 2026-12-21 |

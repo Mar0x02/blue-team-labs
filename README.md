@@ -10,6 +10,7 @@ Dokumentasi perjalanan belajar Blue Team & SOC Analyst — berisi writeup challe
 
 | Challenge | Platform | Category | Difficulty | Status | Date |
 |-----------|----------|----------|------------|--------|------|
+| [Malicious PowerShell Analysis](./BTLO/Malicious%20PowerShell%20Analysis/) | BTLO | Endpoint Forensics | Medium | ✅ | 2026-12-21 |
 | [Browser Forensics - Cryptominer](./BTLO/Browser%20Forensics%20-%20Cryptominer/) | BTLO | Digital Forensics / Browser Forensics | Easy | ✅ | 2026-12-19 |
 | [Source](./BTLO/Source/) | BTLO | Manual Code Review / Vulnerability Research | Medium | ✅ | 2026-08-21 |
 | [LGDroid Lab](./CyberDefenders/LGDroid%20Lab/) | CyberDefenders | Endpoint Forensics | Medium | 🔄 | - |
@@ -115,6 +116,7 @@ Platform berbasis investigasi dan incident response. Setiap lab mensimulasikan i
 | [Hidden Launch](./BTLO/Hidden%20Launch/) | Digital Forensics / macOS Forensics | Medium | 🔄 |
 | [ThePackages](./BTLO/ThePackages/) | OSINT / Google Dorking | Easy | 🔄 |
 | [Source](./BTLO/Source/) | Manual Code Review / Vulnerability Research | Medium | ✅ |
+| [Malicious PowerShell Analysis](./BTLO/Malicious%20PowerShell%20Analysis/) | Endpoint Forensics | Medium | ✅ |
 
 ### 🟣 [CyberDefenders](./CyberDefenders/)
 
