@@ -185,7 +185,7 @@ Akses terakhir ke `fr34k.php` dari IP `103.69.55.212` dapat response **404** —
 - Attacker sempat nyoba exploit **Contact Form 7** (CVE-2020-35489) duluan — upload ke direktori uploads plugin tersebut, tapi semua attempt dapat **404** (gagal).
 - Exploitation berhasil lewat **Simple File List** (CVE-2020-36847): file `fr34k.png` diupload, lalu di-rename server-side jadi `fr34k.php` memanfaatkan bug rename function plugin ini. Web shell diakses berkali-kali (GET/POST campur) dari IP berbeda (`103.69.55.212`) selama ±3 menit, sampai akhirnya akses terakhir dapat **404** — `access.log` cuma nyatet request/response-nya, nggak ada event delete/rename tercatat, jadi penyebab file-nya hilang belum bisa dipastikan dari log ini aja.
 
-Pola banyak IP beda yang muncul di hari & jam yang nyaris sama, dengan status code bervariasi (403/200/404/301/304), kuat indikasi ini **satu actor yang gonta-ganti IP** tiap kali kena block oleh WAF/rate-limit.
+Seluruh aktivitas 7 IP ini muncul di window waktu yang sama (05:42–06:30, kurang dari 1 jam), dan polanya konsisten: begitu satu IP kena **403** (abis brute force/scan kedeteksi WAF atau rate-limit), IP lain langsung lanjutin pola serangan yang sama (scan → brute force → exploitation attempt) dalam hitungan menit. Pola switch-IP-persis-setelah-403 ini kuat nunjukin ini **satu actor** yang gonta-ganti IP (kemungkinan proxy/VPN rotation) tiap kali kena block, bukan beberapa actor independen yang kebetulan nyerang bareng di waktu yang sama.
 
 ### Todo / Follow-up
 
@@ -195,9 +195,13 @@ Pola banyak IP beda yang muncul di hari & jam yang nyaris sama, dengan status co
 - [x] Konfirmasi plugin mana yang jadi entry point exploitation
 - [x] Temukan nama file PHP web shell yang ditinggalkan
 - [x] Cek HTTP response code terakhir saat web shell diakses
-- [ ] Pelajari isi command yang dieksekusi lewat web shell (access log nggak nangkep POST body, perlu artifact lain kalau ada)
-- [ ] Konfirmasi apakah 7 IP ini beneran satu actor yang sama (korelasi timing/behavior lebih detail) atau beberapa actor berbeda yang kebetulan nyerang bareng
-- [ ] Cari tau siapa/apa yang ngehapus `fr34k.php` sebelum akses terakhir attacker (WAF? manual cleanup? security plugin?)
+
+### Keterbatasan Data
+
+Dua hal ini sengaja nggak dimasukin sebagai Todo di atas, karena `access.log` doang nggak cukup buat jawabnya — butuh artifact lain (PCAP, WAF log, atau filesystem audit log) yang nggak tersedia di scope lab ini:
+
+- Isi command yang dieksekusi lewat web shell `fr34k.php` — `access.log` cuma nyatet request/response HTTP, nggak nangkep POST body.
+- Siapa/apa yang ngehapus `fr34k.php` sebelum akses terakhir attacker — nggak ada event delete/rename di `access.log`, cuma kebaca dari munculnya 404.
 
 ---
 
