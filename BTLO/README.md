@@ -41,3 +41,4 @@ Platform investigasi dan incident response. Setiap lab mensimulasikan insiden ny
 | [Macro-ni](./Macro-ni/) | Malware Analysis | Medium | ✅ | - |
 | [Curiosity](./Curiosity/) | Threat Hunting | Medium | ✅ | - |
 | [Malicious PowerShell Analysis](./Malicious%20PowerShell%20Analysis/) | Endpoint Forensics | Medium | ✅ | 2026-12-21 |
+| [Log Analysis - Compromised WordPress](./Log%20Analysis%20-%20Compromised%20WordPress/) | Endpoint Forensics | Medium | 🔄 | - |
