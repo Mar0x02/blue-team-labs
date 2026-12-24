@@ -132,7 +132,7 @@ Masih dari evidence di soal 4 — file yang awalnya diupload sebagai `fr34k.png`
 
 ### 6. What was the HTTP response code provided when the web shell was accessed for the final time?
 
-Akses terakhir ke `fr34k.php` dari IP `103.69.55.212` dapat response **404** — artinya file web shell-nya udah nggak ada lagi di server pas request terakhir ini masuk (kemungkinan dibersihin/di-cleanup sebelum attacker sempat akses lagi).
+Akses terakhir ke `fr34k.php` dari IP `103.69.55.212` dapat response **404** — artinya file web shell-nya udah nggak bisa diakses lagi pas request ini masuk. Catatan: `access.log` cuma nyatet request/response HTTP, nggak ada entry soal aksi delete/rename di filesystem, jadi penyebab pasti kenapa file-nya hilang (dihapus admin, auto-cleanup security plugin, atau attacker sendiri yang self-delete) belum bisa dipastikan cuma dari log ini.
 
 **Proof:**
 ```
@@ -183,7 +183,7 @@ Akses terakhir ke `fr34k.php` dari IP `103.69.55.212` dapat response **404** —
 - `197.13.28.35` brute force juga (13 attempt).
 - `156.32.113.25` & `103.212.94.19` cuma probe halaman plugin (Contact Form 7, Loginizer) tanpa percobaan login — kemungkinan recon pasif.
 - Attacker sempat nyoba exploit **Contact Form 7** (CVE-2020-35489) duluan — upload ke direktori uploads plugin tersebut, tapi semua attempt dapat **404** (gagal).
-- Exploitation berhasil lewat **Simple File List** (CVE-2020-36847): file `fr34k.png` diupload, lalu di-rename server-side jadi `fr34k.php` memanfaatkan bug rename function plugin ini. Web shell diakses berkali-kali (GET/POST campur) dari IP berbeda (`103.69.55.212`) selama ±3 menit, sampai akhirnya akses terakhir dapat **404** — kemungkinan file-nya udah dibersihin.
+- Exploitation berhasil lewat **Simple File List** (CVE-2020-36847): file `fr34k.png` diupload, lalu di-rename server-side jadi `fr34k.php` memanfaatkan bug rename function plugin ini. Web shell diakses berkali-kali (GET/POST campur) dari IP berbeda (`103.69.55.212`) selama ±3 menit, sampai akhirnya akses terakhir dapat **404** — `access.log` cuma nyatet request/response-nya, nggak ada event delete/rename tercatat, jadi penyebab file-nya hilang belum bisa dipastikan dari log ini aja.
 
 Pola banyak IP beda yang muncul di hari & jam yang nyaris sama, dengan status code bervariasi (403/200/404/301/304), kuat indikasi ini **satu actor yang gonta-ganti IP** tiap kali kena block oleh WAF/rate-limit.
 
