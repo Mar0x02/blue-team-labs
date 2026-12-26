@@ -17,6 +17,7 @@ Dokumentasi perjalanan belajar Blue Team & SOC Analyst — berisi writeup challe
 | [LGDroid Lab](./CyberDefenders/LGDroid%20Lab/) | CyberDefenders | Endpoint Forensics | Medium | 🔄 | - |
 | [Hidden Launch](./BTLO/Hidden%20Launch/) | BTLO | Digital Forensics / macOS Forensics | Medium | 🔄 | - |
 | [Network Analysis - Ransomware](./BTLO/Network%20Analysis%20-%20Ransomware/) | BTLO | Network Forensics / PCAP Analysis | Medium | ✅ | 2026-08-21 |
+| [Network Analysis - Malware Compromise](./BTLO/Network%20Analysis%20-%20Malware%20Compromise/) | BTLO | Network Forensics / PCAP Analysis | Medium | ✅ | 2026-12-25 |
 | [BlackEnergy Lab](./CyberDefenders/BlackEnergy%20Lab/) | CyberDefenders | Endpoint Forensics | Medium | ✅ | 2026-08-15 |
 | [OpenWire Lab](./CyberDefenders/OpenWire%20Lab/) | CyberDefenders | Network Forensics | Medium | ✅ | 2026-08-14 |
 | [3CX Supply Chain Lab](./CyberDefenders/3CX%20Supply%20Chain%20Lab/) | CyberDefenders | Threat Intelligence | Easy | ✅ | 2026-08-14 |
@@ -114,6 +115,7 @@ Platform berbasis investigasi dan incident response. Setiap lab mensimulasikan i
 | [Testa](./BTLO/Testa/) | OT Security / ICS Forensics | Medium | ✅ |
 | [Network Analysis - Web Shell](./BTLO/Network%20Analysis%20-%20Web%20Shell/) | Network Forensics / PCAP Analysis | Easy | ✅ |
 | [Network Analysis - Ransomware](./BTLO/Network%20Analysis%20-%20Ransomware/) | Network Forensics / PCAP Analysis | Medium | ✅ |
+| [Network Analysis - Malware Compromise](./BTLO/Network%20Analysis%20-%20Malware%20Compromise/) | Network Forensics / PCAP Analysis | Medium | ✅ |
 | [Hidden Launch](./BTLO/Hidden%20Launch/) | Digital Forensics / macOS Forensics | Medium | 🔄 |
 | [ThePackages](./BTLO/ThePackages/) | OSINT / Google Dorking | Easy | 🔄 |
 | [Source](./BTLO/Source/) | Manual Code Review / Vulnerability Research | Medium | ✅ |
